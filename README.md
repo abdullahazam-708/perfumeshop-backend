@@ -206,4 +206,3 @@ backend/
 - **jsonwebtoken** - JWT authentication
 - **cors** - Cross-origin resource sharing
 - **dotenv** - Environment variables
-"# perfumeshop-backend" 
